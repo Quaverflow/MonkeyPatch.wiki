@@ -31,3 +31,8 @@ The api is very similar to `Proxy<T>()`.
 
 ![ExtensionMethods](https://user-images.githubusercontent.com/81313844/156669725-10d90c78-c205-4b88-92c7-e98dc8014ccc.jpg)
 
+## Async
+
+For return type == `Task<T>`, simply wrap the result in `Task.FromResult()`. Ex. `()=> Task.FromResult(2)`
+For return type == `Task`, simply wrap the result in `Task.CompletedTask.
+
