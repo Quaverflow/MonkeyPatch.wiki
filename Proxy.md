@@ -15,3 +15,8 @@ Write your own method, however long, directly in the setup.
 We're able to get the invocation parameters as shown below.
 
 ![GetInvocation](https://user-images.githubusercontent.com/81313844/156668976-c24af3ec-32f2-4350-ab0a-57ac9998f3e3.jpg)
+
+## Async
+
+For return type == `Task<T>`, simply wrap the result in `Task.FromResult()`. Ex. `()=> Task.FromResult(2)`
+For return type == `Task`, simply wrap the result in `Task.CompletedTask`.
