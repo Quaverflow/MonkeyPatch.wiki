@@ -13,3 +13,7 @@ While for interfaces, abstract and virtual types:
 ![BasicUsage](https://user-images.githubusercontent.com/81313844/156667468-238dcc40-9a6a-4e0e-a58d-f3e2db7e37b3.jpg)
 
 The two apis look very similar, but under the hood they are very different. The goal is to have a very simple api (just a handful of options) that writes the new method body for the desired target.
+
+## Known Issues
+
+private static async methods are not found in release mode. This is currently being investigated.
